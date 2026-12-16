@@ -1,2 +1,3 @@
 # Attendance-Management-System
 The attendance management system is a web-based application designed to simplify and manage student attendance records it allows teachers or administrators to mark, update, and manage student attendance digitally. students can view their attendance records and check their attendance percentage The system help reduce manual work 
+Nutan Deshmukh

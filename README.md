@@ -6,4 +6,14 @@ The attendance management system is a web-based application designed to simplify
 -Sakshi Chobhe
 -Kalayni Adhav
 -Shubham Bhagwat
-#
+# Tools-Used
+-HTML
+-CSS
+-Javascript
+-GitHub
+-Markdown
+# Branching Strategy
+-main: stable code
+-feature login: login page development
+-feature-attendance: attendance marking functionality
+-feature-report: attendance report generation
